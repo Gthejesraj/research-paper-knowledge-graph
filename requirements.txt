@@ -1,0 +1,24 @@
+# Core dependencies
+arxiv
+neo4j
+python-dotenv
+
+# Data processing
+pandas
+numpy
+
+# NLP and embeddings
+sentence-transformers
+transformers
+torch
+
+# Utilities
+tqdm
+requests
+
+# Development
+jupyter
+ipykernel
+black
+flake8
+pytest

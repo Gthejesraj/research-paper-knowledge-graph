@@ -1,0 +1,42 @@
+# Python
+__pycache__/
+*.py[cod]
+*$py.class
+*.so
+.Python
+venv/
+env/
+ENV/
+*.egg-info/
+
+# Jupyter
+.ipynb_checkpoints
+
+# Data files - DON'T UPLOAD THESE
+data/raw/*.json
+data/raw/*.csv
+data/processed/*.json
+data/processed/*.csv
+*.pkl
+*.pickle
+
+# Environment
+.env
+
+# IDE
+.vscode/
+.idea/
+.DS_Store
+
+# Neo4j
+neo4j/
+
+# Logs
+*.log
+
+# Large binary files
+*.dylib
+*.so
+
+# Keep example files
+!.env.example
